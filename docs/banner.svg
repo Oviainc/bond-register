@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#33121d"/>
+  <path d="M 1050 48 L 1136 80 V 158 C 1136 214 1100 246 1050 264 C 1000 246 964 214 964 158 V 80 Z" fill="none" stroke="#f2b33d" stroke-width="10"/>
+  <path d="M 1050 74 L 1112 97 V 156 C 1112 198 1086 224 1050 238 C 1014 224 988 198 988 156 V 97 Z" fill="#f2b33d" opacity="0.18"/>
+  <circle cx="1050" cy="140" r="30" fill="#f2b33d"/>
+  <path d="M 1036 140 L 1047 151 L 1066 129" fill="none" stroke="#33121d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1027" y="196" width="46" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
+  <rect x="1037" y="216" width="26" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#ffffff" letter-spacing="6">BOND REGISTER</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#f2b33d">Cautionnement Tenu — surety-bond capacity, held</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>

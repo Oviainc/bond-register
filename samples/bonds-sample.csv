@@ -1,0 +1,15 @@
+bond_id,contractor,project,obligee,amount,premium_billed,rate,issue_date,expiry_date,completion_basis,status,completion_date
+B-1001,Construction Verdal inc.,Refection de la rue Principale,Ville de Sainte-Agathe,1250000,12500,1.00,2026-03-01,2027-03-01,date,live,
+B-1002,Construction Verdal inc.,Agrandissement de l'ecole primaire,Commission scolaire des Laurentides,860000,8600,1.00,2026-05-15,2026-12-20,date,live,
+B-1003,Construction Verdal inc.,Usine de filtration d'eau,Municipalite de Val-des-Lacs,1480000,14800,1.00,2025-09-01,,completion,live,2026-10-05
+B-1004,Construction Verdal inc.,Stationnement etage,Centre hospitalier regional,975000,9750,1.00,2025-06-01,2026-06-01,date,live,2026-05-28
+B-1005,Construction Verdal inc.,Bibliotheque municipale,Ville de Sainte-Agathe,640000,0,1.00,2024-11-01,2025-11-01,date,released,2025-09-15
+B-1006,Construction Verdal inc.,Condos phase 2,Promoteur Rive-Nord,520000,5200,1.00,2025-02-01,2026-02-01,date,expired,2025-12-20
+B-1007,Construction Verdal inc.,Toiture de l'arena,Ville de Mont-Tremblant,2300000,23000,1.00,2026-10-01,2027-10-01,date,live,
+B-1008,Construction Verdal inc.,Depot municipal,Municipalite de Val-des-Lacs,410000,1850,0.45,,,date,never_issued,
+B-2001,Excavation Nord-Boreale,Refection du chemin du Lac,Municipalite de Labelle,480000,4800,1.00,2026-04-01,2027-04-01,date,live,
+B-2002,Excavation Nord-Boreale,Egouts phase 1,Ville de Riviere-Rouge,690000,6900,1.00,2026-08-01,2027-01-05,date,live,
+B-2003,Excavation Nord-Boreale,Remplacement de ponceaux,Regie des eaux du Nord,355000,3550,1.00,2025-05-01,,completion,live,2026-11-30
+B-2004,Excavation Nord-Boreale,Fosse septique communautaire,Municipalite de Labelle,210000,0,1.00,2025-01-15,2026-01-15,date,cancelled,
+B-3001,Toitures Haut-Saint-Laurent,Toiture du batiment C,Syndicat de copropriete Les Erables,145000,1450,1.00,2026-09-01,2027-09-01,date,live,
+B-3002,Toitures Haut-Saint-Laurent,Caserne de pompiers,Ville de Sainte-Agathe,260000,2600,1.00,2025-04-01,,completion,live,2026-08-01
