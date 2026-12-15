@@ -4,8 +4,8 @@
 
 Un registre de portefeuille de cautionnements, de capacité et
 de renouvellements pour les entrepreneurs et les courtiers en
-cautionnement (idée nº 50 du programme d'idées de revenus
-OVIA). La capacité de cautionnement d'un entrepreneur décide
+cautionnement. La capacité de cautionnement d'un entrepreneur
+décide
 du volume de travail que l'entreprise peut soumissionner, et
 pourtant les cautionnements en vigueur, la capacité déjà
 engagée, les limites par projet et les limites globales, les

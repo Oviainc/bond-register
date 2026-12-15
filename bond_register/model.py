@@ -55,8 +55,7 @@ A contractor with no limits entry is reported with committed
 capacity shown and free capacity unknown. The register never
 invents a limit the config does not carry.
 
-No-invention rule, same discipline as the seat sentinel and
-the AP sentinel: a field the CSV leaves blank stays None on
+No-invention rule: a field the CSV leaves blank stays None on
 the record. Analysis never fills a gap with an assumed value:
 a bond with no amount is still registered and counted, and
 is excluded from every dollar total.

@@ -3,8 +3,7 @@
 ![Bond Register](docs/banner.svg)
 
 Un registro de cartera de fianzas, capacidad y renovaciones
-para contratistas y corredores de fianzas (idea n.º 50 del
-programa de ideas de ingresos de OVIA). La capacidad de
+para contratistas y corredores de fianzas. La capacidad de
 afianzamiento de un contratista decide cuánto trabajo puede
 licitar la empresa, y sin embargo las fianzas vigentes, la
 capacidad ya comprometida, los límites por proyecto y los

@@ -3,8 +3,8 @@
 ![Bond Register](docs/banner.svg)
 
 A surety-bond portfolio, capacity and renewal register for
-contractors and bond brokers (IDEA #50 in the OVIA income-ideas
-programme). A contractor's bonding capacity decides how much
+contractors and bond brokers. A contractor's bonding capacity
+decides how much
 work the firm can bid for, yet the live bonds, the capacity
 already committed, the single-project and aggregate limits,
 the expiries and the releases still owed usually sit in three

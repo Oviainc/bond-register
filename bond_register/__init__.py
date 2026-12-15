@@ -1,5 +1,4 @@
-"""Bond Register: Cautionnement Tenu (IDEA #50 in the OVIA
-income-ideas programme).
+"""Bond Register: Cautionnement Tenu.
 
 Reads a CSV of one contractor's or one broker book's surety
 bonds plus a limits config, and keeps the register the bond
