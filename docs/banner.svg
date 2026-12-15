@@ -7,6 +7,6 @@
   <rect x="1027" y="196" width="46" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
   <rect x="1037" y="216" width="26" height="10" rx="5" fill="#ffffff" opacity="0.35"/>
   <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#ffffff" letter-spacing="6">BOND REGISTER</text>
-  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#f2b33d">Cautionnement Tenu — surety-bond capacity, held</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#f2b33d">Cautionnement Tenu: surety-bond capacity, held</text>
   <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
 </svg>
